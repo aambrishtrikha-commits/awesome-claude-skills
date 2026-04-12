@@ -82,6 +82,8 @@ Claude reads the `description` to decide when to activate a skill. The skill the
 - [prompt-guard](https://github.com/aambrishtrikha-commits/prompt-guard) — Linter for AI system prompts. Catches identity leaks, missing guardrails, hallucination risks before deployment.
 
 ---
+- [toprank](https://github.com/nowork-studio/toprank) — Open-source SEO and Google Ads skills for Claude Code.
+
 
 ## Guides
 
