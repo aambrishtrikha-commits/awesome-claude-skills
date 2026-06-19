@@ -67,7 +67,7 @@ Claude reads the `description` to decide when to activate a skill. The skill the
 
 ## Business
 
-*Submissions welcome — see [Contributing](#contributing).*
+- [NotFair](https://github.com/nowork-studio/NotFair) — Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live data through Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP. Includes skills for keyword research, meta tags, schema markup, content writing, ad audits, and bid management.
 
 ## Design
 
